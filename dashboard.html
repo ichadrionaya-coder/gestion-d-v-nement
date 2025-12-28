@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | MyManager</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1>MyManager - Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="dashboard-content">
+    <h2>Bienvenue sur le Dashboard !</h2>
+    <h2>Statistiques</h2>
+<ul>
+  <li>Événements : <span id="statEvents">0</span></li>
+  <li>Participants : <span id="statParticipants">0</span></li>
+  <li>Billets : <span id="statTickets">0</span></li>
+</ul>
+
+<script>
+  document.getElementById("statEvents").textContent =
+    JSON.parse(localStorage.getItem("events"))?.length || 0;
+
+  document.getElementById("statParticipants").textContent =
+    JSON.parse(localStorage.getItem("participants"))?.length || 0;
+
+  document.getElementById("statTickets").textContent =
+    JSON.parse(localStorage.getItem("tickets"))?.length || 0;
+</script><h2>Statistiques</h2>
+
+    <!-- Cartes statistiques -->
+    <div class="cards">
+      <div class="card">Événements: 0</div>
+      <div class="card">Participants: 0</div>
+      <div class="card">Conférenciers: 0</div>
+      <div class="card">Salles: 0</div>
+      <div class="card">Billets: 0</div>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+  <div class="sidebar">
+  <h2>MyManager</h2>
+  <a href="pages/events.html">Événements</a>
+  <a href="pages/participants.html">Participants</a>
+  <a href="pages/speakers.html">Conférenciers</a>
+  <a href="pages/salles.html">Salles</a>
+  <a href="pages/billets.html">Billetterie</a>
+  <a href="index.html">Déconnexion</a>
+</div>
+</body>
+</html>

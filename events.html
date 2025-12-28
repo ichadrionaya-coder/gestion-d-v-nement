@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Événements | MyManager</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="events-page">
+
+  <nav class="navbar">
+    <h1>Événements</h1>
+    <button onclick="window.location.href='../dashboard.html'">Retour Dashboard</button>
+  </nav>
+
+  <div class="content">
+    <h2>Liste des Événements</h2>
+
+    <!-- Formulaire pour ajouter/modifier -->
+    <form id="eventForm">
+      <input type="text" id="eventName" placeholder="Nom de l'événement" required>
+      <input type="date" id="eventDate" required>
+      <button type="submit">Ajouter / Modifier</button>
+    </form>
+
+    <!-- Tableau des événements -->
+    <table id="eventsTable" border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Date</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Les événements apparaîtront ici -->
+      </tbody>
+    </table>
+  </div>
+  <script src="../js/events.js"></script>
+</body>
+</html>

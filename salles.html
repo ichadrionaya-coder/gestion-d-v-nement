@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Salles | MyManager</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Salles</h1>
+    <button onclick="window.location.href='../dashboard.html'">Retour Dashboard</button>
+  </nav>
+
+  <div class="content">
+    <h2>Gestion des Salles</h2>
+
+    <form id="roomForm">
+      <input type="text" id="roomName" placeholder="Nom de la salle" required>
+      <input type="number" id="roomCapacity" placeholder="Capacité" required>
+      <button type="submit">Ajouter / Modifier</button>
+    </form>
+
+    <table id="roomsTable" border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Salle</th>
+          <th>Capacité</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="../js/salles.js"></script>
+</body>
+</html>

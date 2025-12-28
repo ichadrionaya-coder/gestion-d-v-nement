@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Participants | MyManager</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Participants</h1>
+    <button onclick="window.location.href='../dashboard.html'">Retour Dashboard</button>
+  </nav>
+
+  <div class="content">
+    <h2>Liste des Participants</h2>
+
+    <form id="participantForm">
+      <input type="text" id="participantName" placeholder="Nom du participant" required>
+      <input type="email" id="participantEmail" placeholder="Email" required>
+      <button type="submit">Ajouter / Modifier</button>
+    </form>
+
+    <table id="participantsTable" border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="../js/participants.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Conférenciers | MyManager</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Conférenciers</h1>
+    <button onclick="window.location.href='../dashboard.html'">Retour Dashboard</button>
+  </nav>
+
+  <div class="content">
+    <h2>Liste des Conférenciers</h2>
+
+    <form id="speakerForm">
+      <input type="text" id="speakerName" placeholder="Nom du conférencier" required>
+      <input type="text" id="speakerTopic" placeholder="Sujet" required>
+      <button type="submit">Ajouter / Modifier</button>
+    </form>
+
+    <table id="speakersTable" border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Sujet</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="../js/speakers.js"></script>
+</body>
+</html>

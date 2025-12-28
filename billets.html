@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Billetterie | MyManager</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <h1>Billetterie</h1>
+    <button onclick="window.location.href='../dashboard.html'">Retour Dashboard</button>
+  </nav>
+
+  <div class="content">
+    <h2>Gestion des Billets</h2>
+
+    <form id="ticketForm">
+      <input type="text" id="participant" placeholder="Nom du participant" required>
+      <input type="text" id="event" placeholder="Nom de l’événement" required>
+      <select id="type">
+        <option>Standard</option>
+        <option>VIP</option>
+        <option>Étudiant</option>
+      </select>
+      <button type="submit">Créer Billet</button>
+    </form>
+
+    <table id="ticketsTable" border="1" cellpadding="5">
+      <thead>
+        <tr>
+          <th>Participant</th>
+          <th>Événement</th>
+          <th>Type</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="../js/billets.js"></script>
+</body>
+</html>
